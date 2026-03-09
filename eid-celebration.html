@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>عيد الفطر المبارك 🌙</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="stars" id="stars"></div>
+
+    <!-- Lanterns -->
+    <div class="top-deco">
+      <div class="lantern">
+        <div class="lantern-string"></div>
+        <div class="lantern-body"><div class="lantern-glow"></div></div>
+      </div>
+      <div class="lantern">
+        <div class="lantern-string"></div>
+        <div
+          class="lantern-body"
+          style="background: linear-gradient(135deg, #2e9e6e, #1a6b4a)"
+        >
+          <div class="lantern-glow"></div>
+        </div>
+      </div>
+      <div class="lantern">
+        <div class="lantern-string"></div>
+        <div
+          class="lantern-body"
+          style="background: linear-gradient(135deg, #d4a017, #8b6914)"
+        >
+          <div class="lantern-glow"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero -->
+    <div class="hero">
+      <span class="moon-icon">🌙</span>
+      <h1>عيد فطر مبارك</h1>
+      <p class="subtitle">
+        كل عام وأنتِ بخير يا <span class="name">رحوبه 🌸</span>
+      </p>
+      <div class="name-tag">عارفه العيد و العديه أنتِ الاتنين ✨</div>
+    </div>
+
+    <div class="divider">
+      <div class="divider-line"></div>
+      <div class="divider-icon">✦</div>
+      <div class="divider-line"></div>
+    </div>
+
+    <!-- Message -->
+    <div class="message-card">
+      <div class="message-inner">
+        <p>
+          العيد جه… 🌙<br />
+          وأجمل حاجة فيه إنك معايا ✨<br />
+          كل عيد وإنتِ في سعادة يا قلبي 💛
+        </p>
+      </div>
+    </div>
+
+    <div class="divider">
+      <div class="divider-line"></div>
+      <div class="divider-icon">🍪</div>
+      <div class="divider-line"></div>
+    </div>
+
+    <!-- Kahk Vote -->
+    <div class="kahk-vote">
+      <p class="kahk-vote-title">إيه أحلى حاجة في الصينية؟ 🤤</p>
+      <!-- Kahk & Biscuit -->
+      <div class="kahk-tray">
+        <!-- <div class="kahk-item" style="--fd: 2.1s; --fr: 4deg; --fs: 52px">
+          <span class="kahk-emoji">🍩</span>
+          <span class="kahk-label">كحك بالسكر</span>
+        </div> -->
+        <div class="kahk-item" style="--fd: 2.7s; --fr: -3deg; --fs: 44px">
+          <span class="kahk-emoji">🍪</span>
+          <span class="kahk-label">بسكوت</span>
+        </div>
+        <div class="kahk-item" style="--fd: 1.9s; --fr: 6deg; --fs: 58px">
+          <span class="kahk-emoji">🍩</span>
+          <span class="kahk-label">كحك بالعجوة</span>
+        </div>
+        <div class="kahk-item" style="--fd: 2.4s; --fr: -5deg; --fs: 46px">
+          <span class="kahk-emoji">🍪</span>
+          <span class="kahk-label">غريبة</span>
+        </div>
+        <div class="kahk-item" style="--fd: 3s; --fr: 3deg; --fs: 50px">
+          <span class="kahk-emoji">🍩</span>
+          <span class="kahk-label">كحك بالملبن</span>
+        </div>
+      </div>
+      <div class="kahk-options">
+        <button
+          class="kahk-btn"
+          onclick="
+            pickKahk(
+              this,
+              '🍩 كحك بالسكر',
+              'كحك بالسكر؟! طب ما انتي أصلاً سكر 😂 كده احنا بقينا في مرحلة سكر × سكر… العيد دا هيبقى خطر عليا كدا😂 !',
+            )
+          "
+        >
+          <span class="kahk-btn-icon">🍩</span>
+          <span class="kahk-btn-name">كحك بالسكر</span>
+        </button>
+        <button
+          class="kahk-btn"
+          onclick="
+            pickKahk(
+              this,
+              '🍩 كحك بالعجوة',
+              'بالعجوة؟! اختيار تقيل الصراحة 👌 واضح إنك فاهمة في الكحك… بس استني ما تاكليش كله لوحدك!'
+            )
+          "
+        >
+          <span class="kahk-btn-icon">🍩</span>
+          <span class="kahk-btn-name">كحك بالعجوة</span>
+        </button>
+        <button
+          class="kahk-btn"
+          onclick="
+            pickKahk(
+              this,
+              '🍩 كحك بالملبن',
+              'ملبن؟! بتحبي الملبن يا ملبن إنتِ 😂 طب ما طبيعي… الحلو بيحب الحلو 💛'
+            )
+          "
+        >
+          <span class="kahk-btn-icon">🍩</span>
+          <span class="kahk-btn-name">كحك بالملبن</span>
+        </button>
+        <button
+          class="kahk-btn"
+          onclick="
+            pickKahk(
+              this,
+              '🍪 بسكوت',
+              'بسكوت؟! لأ لأ لأ… ده عيد يا رحاب مش فطار مدرسة 😂 رجعي اختياراتك بسرعة!',
+            )
+          "
+        >
+          <span class="kahk-btn-icon">🍪</span>
+          <span class="kahk-btn-name">بسكوت</span>
+        </button>
+        <button
+          class="kahk-btn"
+          onclick="
+            pickKahk(
+              this,
+              '🍪 غريبة',
+              'غريبة؟! اختيار مناسب جدًا… لأنك بصراحة غريبة شوية 😂 مرة هادية ومرة مجنونة… بس في الحالتين قمر!',
+            )
+          "
+        >
+          <span class="kahk-btn-icon">🍪</span>
+          <span class="kahk-btn-name">غريبة</span>
+        </button>
+        <button
+          class="kahk-btn"
+          onclick="
+            pickKahk(
+              this,
+              '🍰 بيتيفور',
+              'بيتيفور؟! يا سلام! واضح إننا دخلنا العيد الأوروبي 😂 خلاص هنقولك Bonjour يا مدام رحاب!',
+            )
+          "
+        >
+          <span class="kahk-btn-icon">🍰</span>
+          <span class="kahk-btn-name">بيتيفور</span>
+        </button>
+      </div>
+      <div class="kahk-response" id="kahkResponse">
+        <div class="kahk-response-text" id="kahkResponseText"></div>
+        <div class="eat-encourage" id="eatEncourage"></div>
+      </div>
+    </div>
+
+    <div class="divider" style="margin-top: 30px">
+      <div class="divider-line"></div>
+      <div class="divider-icon">🎁</div>
+      <div class="divider-line"></div>
+    </div>
+    <div class="game-section">
+      <h2 class="game-title">💰 خمّني العيدية كام؟</h2>
+      <div class="game-box">
+        <div class="gift-display" id="giftDisplay">
+          <div class="gift-box-el"></div>
+          <div class="gift-lid" id="giftLid"></div>
+          <div class="gift-bow">🎀</div>
+        </div>
+
+        <div class="attempts-row" id="attemptsRow"></div>
+
+        <div class="hint-area" id="hintArea">
+          <span class="hint-placeholder" id="hintPlaceholder"
+            >اكتبي رقم وأنا أقولك أكتر ولا أقل! 🔼🔽</span
+          >
+          <span class="hint-text" id="hintText"></span>
+        </div>
+
+        <div id="gameInputArea">
+          <input
+            type="number"
+            class="guess-input"
+            id="guessInput"
+            placeholder="اكتبي المبلغ بالجنيه..."
+            min="0"
+            max="99999"
+          />
+          <div class="btn-row">
+            <button class="btn btn-primary" onclick="checkGuess()">
+              🎯 جرّبي!
+            </button>
+          </div>
+        </div>
+
+        <div class="result-area">
+          <div class="result-msg" id="resultMsg"></div>
+        </div>
+
+        <div class="reveal-screen" id="revealScreen">
+          <span class="reveal-gift-icon" id="revealIcon">💸</span>
+          <div class="reveal-answer" id="revealAnswer"></div>
+          <div class="reveal-sub" id="revealSub"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">صُنع بـ <span>❤</span> لأجمل إنسانة في الدنيا</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
